@@ -20,8 +20,8 @@ Changing the indicators had a bigger effect on the rankings, with an average cha
 ![Figure 2a](figures/fig2a_heatmap.svg)
 ![Figure 2b](figures/fig2b_profiles.svg)
 
-Least correlated indicator: women's labor force participation (lfp_female).
-Women's labour force participation had the lowest correlation with the other indicators, with an average absolute correlation of 0.04. This means it provides different information and can affect the overall rankings when included in the index. Honduras was an unusual case because its GDP score was 0.63, which was much lower than the median, while its child survival score was 0.93, which was close to the median. Small multiple charts are useful because they make it easy to understand one country's performance across different indicators. However, comparing different countries for the same indicator can be a little difficult.
+Least correlated indicator: 
+Women's labour force participation had the lowest correlation with the other indicators, with an average absolute correlation of 0.04. This means it provides different information and can affect the overall rankings when included in the index. The heatmap shows that higher GDP usually goes with lower under-5 mortality. Honduras was an unusual case because its GDP score was 0.63, which was much lower than the median, while its child survival score was 0.93, which was close to the median. I chose small multiples because they make it easy to understand one country's performance across different indicators. However, comparing different countries for the same indicator can be a little difficult.
 
 
 
