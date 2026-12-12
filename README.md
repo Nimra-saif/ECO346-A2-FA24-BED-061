@@ -12,7 +12,6 @@ Run from the repository root:
 ![Figure 1](figures/fig1_slopegraph.svg)
 
 US world ranks: I1 = 21, I2 = 21, I3 = 21.
-Q1
 Changing the indicators had a bigger effect on the rankings, with an average change of 3.83 places across my six countries, compared to only 1.83 places when changing the formula. This is because the first five indicators were strongly related to each other, while women's labour force participation was not closely related to them. For example, Pakistan's rank changed from 116 to 128, while China's rank improved from 43 to 36. However, Ecuador was an exception, as its ranking changed more when the formula was changed (67 to 62). This shows that rankings depend on how an index is designed, and one ranking table cannot show a country's actual position perfectly.
 
 
