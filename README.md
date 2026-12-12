@@ -32,10 +32,9 @@ Women's labour force participation had the lowest correlation with the other ind
 Base year: 2000. Average annual growth, 1950-2022: 1.87%.
 
 (i) Linear vs Log Axis
-Panel (b), which uses the log scale, is better because it shows percentage growth more clearly. A linear scale only shows the actual increase, while a log scale helps us compare growth rates. The US growth rate was 2.20% before 2000 and 1.10% after 2000.
-
+Panel (b), which uses the log scale, is better because it shows percentage growth more clearly. A linear scale only shows the actual increase, while a log scale helps us compare growth rates.The US average annual growth rate was 2.20% in 1950–2000 and 1.10% in 2000–2022 
 (ii) Base Year
-The year 2000 was chosen as the base year because it makes comparison easier. Its value is set to 100, so the value of 127 in 2022 means the economy grew by 27% compared to 2000. Choosing another base year would change the numbers but not the overall trend.
+The year 2000 was chosen as the base year because it makes comparison easier. Its value is set to 100, so the value of 127 in 2022 means the gdp per capita grew by 27% compared to 2000. Choosing another base year would change the numbers but not the overall trend.
 
 (iii) Moving Average vs HP Trend
 Between 2018 and 2020, both lines are very close to each other and show a similar trend. However, the moving average stops at 2020, while the HP trend continues until 2022. The HP trend near the end is less reliable because there is no future data available.
